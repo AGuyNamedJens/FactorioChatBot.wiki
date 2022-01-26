@@ -1,5 +1,3 @@
-# Configuration
-    
   > Rename `config.json.example` to `config.json`.
 
   - Set `logFile` to the path you set earlier. 
