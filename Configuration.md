@@ -2,13 +2,17 @@
 
   - Set `logFile` to the path you set earlier. 
 
-  - set `prefix` to a prefix of your choice. This is used for discord commands.
+  - set `prefix` to a prefix of your choice. This is used for Discord commands.
 
-  - set `chatChannel` with your discord channel ID for the chat messages. ([Help](https://support.discordapp.com/hc/en-us/articles/206346498-Where-can-I-find-my-User-Server-Message-ID-))
+  - set `chatChannel` with your Discord channel ID for the chat messages. ([Help](https://support.discordapp.com/hc/en-us/articles/206346498-Where-can-I-find-my-User-Server-Message-ID-))
+
+  - set `consoleChannel` to the channel ID if you want to have a seperate channel for executing factorio commands. This won't return a response. **WARNING: COMMANDS EXECUTED MIGHT DISABLE ACHIEVEMENTS**
 
   - set `cleanMessages` to true if you want to have clean messages in Factorio. **WARNING: THIS WILL DISABLE ACHIEVEMENTS!**
 
-  - set `consoleChannel` to the channel ID if you want to have a seperate channel for executing factorio commands. This won't return a response. **WARNING: COMMANDS EXECUTED MIGHT DISABLE ACHIEVEMENTS**
+  - set `deleteMessages` to true if you want to delete every sent message in the selected Discord channel.
+
+  - set `sentMessages` to true if you want every sent message in the selected Discord channel made fancy. Set `deleteMessages` to true for the best experience.
 
   - set `logLines` to true if you want to have every line in the log file to be logged to console, includes chat, warnings and joins/leaves **WARNING: LOG SIZE WILL INCREASE BY A LOT AFTER A WHILE (GBs)**
 
