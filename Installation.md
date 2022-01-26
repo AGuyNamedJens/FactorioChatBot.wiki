@@ -1,19 +1,3 @@
-# Factorio Chat Bot
-Two-Directional chat bot connecting Discord and Factorio chats together, written in nodejs.
-[Examples](https://github.com/AGuyNamedJens/FactorioChatBot/blob/master/EXAMPLES.md)
-
-This bot does **not**:
-- Disable Achievements **BY DEFAULT**.
-- Require mods to run.
-
-The guide below is made for factorio servers on Linux. Windows guide might be added on a later date.
-
-# Requirements
-  1. A Discord Bot
-  2. A factorio server with RCON enabled
-  3. A factorio server with Logging enabled
-  4. Node.JS V14 (V16 is recommended!)
-
 # Setting up a Discord Application
 
 Head over to [Discord's developer page](https://discord.com/developers/applications) to create a new application
